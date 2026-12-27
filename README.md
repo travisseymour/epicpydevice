@@ -25,7 +25,7 @@ uv add epicpydevicelib
 
 ### Requirements
 
-- Python 3.11 - 3.14
+- Python 3.11 - 3.15
 - [epiclibcpp](https://github.com/travisseymour/epiclibcpp) - Python bindings for EPIClib
 
 ## Quick Start

@@ -24,13 +24,13 @@ install:
 	uv sync
 
 build:
-	uvx --from build pyproject-build --sdist --wheel
+	uv build
 
 test-upload: build
-	uvx twine upload --repository testpypi dist/*
+	uvx twine upload --repository epicpydevicelib-test dist/*
 
 upload: build
-	uvx twine upload --repository pypi dist/*
+	uvx twine upload --repository epicpydevicelib dist/*
 
 install-lib-from-test:
 	uv pip install --index-url $(TESTPYPI) --extra-index-url $(PYPI) $(PACKAGE)
