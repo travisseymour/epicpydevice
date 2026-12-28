@@ -396,7 +396,8 @@ class EpicPyDevice(Device_base):
         self,
         object_name: Symbol,
         property_name: Symbol,
-        property_value: float,
+        # NOTE: keep int here. Unlike type checkers, multimethod doesn't accept an int for a float!
+        property_value: int | float,
     ):
         """Tell the simulated human we have a value for a property of a visual object"""
         super().set_visual_object_property(
